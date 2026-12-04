@@ -1,0 +1,12 @@
+.fx-bar{position:fixed;top:0;left:0;right:0;height:3px;z-index:999;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#08c9a9,#8266f5,#ff4a6e)}
+.fx{opacity:0;translate:0 28px;transition:opacity .6s ease,translate .6s ease,transform .2s ease,border-color .2s}
+.fx.fx-in{opacity:1;translate:0 0}
+.pl-card:hover{box-shadow:0 18px 40px rgba(130,102,245,.25)}
+.pl-btn{transition:scale .2s}.pl-btn:hover{scale:1.05}
+.pl-hero h1{background:linear-gradient(90deg,#fff,#08c9a9,#8266f5,#ff4a6e,#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:fx-flow 9s linear infinite}
+@keyframes fx-flow{to{background-position:-300% 0}}
+.mq{overflow:hidden;white-space:nowrap;padding:16px 0;border-block:1px solid rgba(255,255,255,.12);color:#fff;font-weight:700;font-size:20px}
+.mq div{display:inline-block;animation:fx-run 28s linear infinite}
+@keyframes fx-run{to{transform:translateX(-50%)}}
+.pl details{border-bottom:1px solid rgba(255,255,255,.14);padding:16px 0}.pl summary{cursor:pointer;font-weight:700}
+@media(prefers-reduced-motion:reduce){.mq div,.pl-hero h1{animation:none}}
