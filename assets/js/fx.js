@@ -11,13 +11,13 @@
     e.target.classList.add('fx-in');
     io.unobserve(e.target);
   }), { threshold: 0.12 });
-  document.querySelectorAll('.pl-card, .cs, .pl h2, .pl details').forEach((el, i) => {
+  document.querySelectorAll('.pl-card:not(.nf-card), .nf-row, .cs, .pl h2, .pl details').forEach((el, i) => {
     el.classList.add('fx');
     el.style.transitionDelay = `${(i % 4) * 70}ms`;
     io.observe(el);
   });
 
-  document.querySelectorAll('.pl-card, .cs img, .cs video').forEach((el) => {
+  document.querySelectorAll('.pl-card:not(.nf-card), .cs img, .cs video').forEach((el) => {
     el.addEventListener('pointermove', (ev) => {
       const r = el.getBoundingClientRect();
       const x = (ev.clientX - r.left) / r.width - 0.5;

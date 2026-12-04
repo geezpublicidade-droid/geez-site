@@ -21,12 +21,12 @@ window.GEEZ_I18N = {
     'home.guide.title': 'Ei, uma dica rápida',
     'home.guide.text':  'O menu de navegação fica <strong>aqui embaixo</strong> — use os ícones para explorar o site.',
 
-    'home.hero.eyebrow': 'Geez Marketing · São Caetano do Sul',
+    'home.hero.eyebrow': 'Vem e veja com seus próprios olhos',
     'home.hero.line1': 'Sua empresa',
-    'home.hero.line2': 'é boa.',
-    'home.hero.line3': 'Mas ninguém',
-    'home.hero.line4': '<em>sabe disso?</em>',
-    'home.hero.sub': 'Transformamos negócios invisíveis em marcas desejadas, sem cobrar uma fortuna por isso.',
+    'home.hero.line2': 'não nasceu',
+    'home.hero.line3': 'para ser',
+    'home.hero.line4': '<em>invisível.</em>',
+    'home.hero.sub': 'Criamos marcas que despertam desejo, conquistam atenção e transformam presença em negócios.',
     'home.hero.cta': 'Quero meu Raio-X grátis',
     'home.hero.badge': 'Geez Studio',
 

@@ -34,4 +34,16 @@
     <loc>https://geezmarketing.com.br/cases.html</loc>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://geezmarketing.com.br/raio-x.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://geezmarketing.com.br/lab.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geezmarketing.com.br/invisiveis.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>

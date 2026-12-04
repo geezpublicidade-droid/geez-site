@@ -1,0 +1,29 @@
+/* Geez UI: fontes, escala e componentes comuns das páginas novas */
+:root{--gz-bg:#0d0d0d;--gz-teal:#08c9a9;--gz-violet:#8266f5;--gz-pink:#ff4a6e;--gz-lime:#c8ff3d;--gz-text:#f5f5f5;--gz-muted:rgba(255,255,255,.74);--gz-line:rgba(255,255,255,.16);--gz-r:20px}
+.pl,.cs,.caminhos,.rx-wrap,.lab,.inv,.mq,.promo-flut,.mg-btn{font-family:var(--font-body)}
+.pl h1,.pl h2,.pl h3,.caminhos h2,.cam b,.cs h2,.rx-q,.rx-res h2,.rx-wrap h3,.pl-card strong,.nf-card strong,.flip span,.anel span,.mq,.plano em,.lab h2,.inv h2,.inv h3{font-family:var(--font-heading);letter-spacing:-.01em}
+.pl h1{font-size:clamp(44px,7vw,92px);font-weight:700;line-height:1}
+.pl h2,.caminhos h2,.inv h2,.lab h2{font-size:clamp(26px,3.4vw,42px);font-weight:600;line-height:1.1;margin-bottom:18px}
+.pl p,.cs p,.caminhos p,.inv p,.lab p{font-size:17px;line-height:1.6;color:var(--gz-muted);opacity:1}
+.pl-card span,.cam span{font-size:15px;font-weight:500}.pl-card small{font-size:14px;color:var(--gz-muted);opacity:1}
+.pl-btn,.cam,.rx-ops button,.lab button,.inv .pl-btn{min-height:48px}
+.pl-btn{font-family:var(--font-heading);font-weight:600;letter-spacing:.02em}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,.flip:focus-visible{outline:3px solid var(--gz-lime);outline-offset:3px}
+.gz-trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 26px;font:600 14px var(--font-heading);letter-spacing:.08em;text-transform:uppercase;color:var(--gz-muted)}
+.gz-trust b{color:var(--gz-lime)}
+.gz-portas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px}
+.gz-portas a{display:flex;gap:14px;align-items:center;padding:18px 20px;border-radius:16px;border:1px solid var(--gz-line);color:#fff;text-decoration:none;font:600 16px var(--font-heading);transition:border-color .25s,translate .25s}
+.gz-portas a:hover{border-color:var(--gz-teal);translate:0 -3px}.gz-portas small{display:block;font:400 14px var(--font-body);color:var(--gz-muted)}
+/* Modo Geez */
+.mg-btn{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:70;display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--gz-line);background:rgba(13,13,13,.82);backdrop-filter:blur(8px);color:#fff;font-weight:600;font-size:14px;cursor:pointer;transition:background .25s,border-color .25s}
+.mg-btn svg{width:16px;height:16px}.mg-btn[aria-pressed=true]{background:linear-gradient(90deg,var(--gz-teal),var(--gz-violet),var(--gz-pink));border-color:transparent}
+html.modo-geez body{background:#07060c}
+html.modo-geez h1,html.modo-geez h2{text-shadow:3px 0 rgba(255,74,110,.8),-3px 0 rgba(8,201,169,.8)}
+html.modo-geez body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:65;background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
+html.modo-geez .pl-card,html.modo-geez .cam,html.modo-geez .cs img,html.modo-geez #rx,html.modo-geez .lab-prev{box-shadow:0 0 0 1px var(--gz-pink),0 0 34px rgba(130,102,245,.5)}
+html.modo-geez img,html.modo-geez video,html.modo-geez .pl-hero,html.modo-geez .nf-card{filter:saturate(1.4) contrast(1.08)}
+html.modo-geez .pl h2,html.modo-geez .caminhos h2{animation:mg-hue 6s linear infinite}@keyframes mg-hue{to{filter:hue-rotate(360deg)}}
+.mg-glow{position:fixed;top:-160px;left:-160px;width:320px;height:320px;border-radius:50%;pointer-events:none;z-index:64;background:radial-gradient(circle,rgba(130,102,245,.38),transparent 65%);opacity:0;transition:opacity .3s;mix-blend-mode:screen}
+html.modo-geez .mg-glow{opacity:1}
+@media(prefers-reduced-motion:reduce){html.modo-geez .pl h2,html.modo-geez .caminhos h2{animation:none}.mg-glow{display:none}}
+@media(max-width:700px){.mg-btn{top:auto;bottom:96px;left:14px;transform:none;font-size:13px}}
