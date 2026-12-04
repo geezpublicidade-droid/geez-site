@@ -27,4 +27,11 @@
     });
     el.addEventListener('pointerleave', () => { el.style.transform = ''; });
   });
+
+  const heroi = document.querySelector('.pl-hero');
+  if (heroi) heroi.addEventListener('pointermove', (ev) => {
+    const x = (ev.clientX / innerWidth - 0.5) * -4;
+    const y = (ev.clientY / innerHeight - 0.5) * -4;
+    heroi.style.backgroundPosition = `${70 + x}% ${50 + y}%`;
+  });
 })();
